@@ -1,0 +1,90 @@
+[
+  {
+    "name": "Iron Man",
+    "attributes": {
+      "isReal": false,
+      "isHero": true,
+      "wearsSuit": true,
+      "usesMagic": false,
+      "isFromMarvel": true,
+      "isFromDC": false
+    }
+  },
+  {
+    "name": "Spider-Man",
+    "attributes": {
+      "isReal": false,
+      "isHero": true,
+      "wearsSuit": true,
+      "usesMagic": false,
+      "isFromMarvel": true,
+      "isFromDC": false
+    }
+  },
+  {
+    "name": "Batman",
+    "attributes": {
+      "isReal": false,
+      "isHero": true,
+      "wearsSuit": true,
+      "usesMagic": false,
+      "isFromMarvel": false,
+      "isFromDC": true
+    }
+  },
+  {
+    "name": "Superman",
+    "attributes": {
+      "isReal": false,
+      "isHero": true,
+      "wearsSuit": true,
+      "usesMagic": false,
+      "isFromMarvel": false,
+      "isFromDC": true
+    }
+  },
+  {
+    "name": "Harry Potter",
+    "attributes": {
+      "isReal": false,
+      "isHero": true,
+      "wearsSuit": false,
+      "usesMagic": true,
+      "isFromMarvel": false,
+      "isFromDC": false
+    }
+  },
+  {
+    "name": "Shah Rukh Khan",
+    "attributes": {
+      "isReal": true,
+      "isHero": false,
+      "wearsSuit": true,
+      "usesMagic": false,
+      "isFromMarvel": false,
+      "isFromDC": false
+    }
+  },
+  {
+    "name": "Virat Kohli",
+    "attributes": {
+      "isReal": true,
+      "isHero": false,
+      "wearsSuit": false,
+      "usesMagic": false,
+      "isFromMarvel": false,
+      "isFromDC": false
+    }
+  },
+  {
+    "name": "Narendra Modi",
+    "attributes": {
+      "isReal": true,
+      "isHero": false,
+      "wearsSuit": true,
+      "usesMagic": false,
+      "isFromMarvel": false,
+      "isFromDC": false
+    }
+  }
+]

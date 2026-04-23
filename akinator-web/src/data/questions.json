@@ -1,0 +1,8 @@
+[
+  { "key": "isReal", "question": "Is your character a real person?" },
+  { "key": "isHero", "question": "Is your character known as a hero?" },
+  { "key": "usesMagic", "question": "Does your character use magic?" },
+  { "key": "wearsSuit", "question": "Does your character usually wear a suit/costume?" },
+  { "key": "isFromMarvel", "question": "Is your character from Marvel?" },
+  { "key": "isFromDC", "question": "Is your character from DC?" }
+]
