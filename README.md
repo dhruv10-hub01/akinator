@@ -7,7 +7,7 @@
 - **Seed dataset**: 30+ famous people/characters with attributes.
 - **Wikipedia integration**: backend fetches and caches **thumbnail + short extract** for top guesses (and when learning).
 - **Embeddings rerank (optional)**: vector similarity reranking (posterior × similarity) to match “similar” characters even with sparse/unknown answers.
-- **Bonus LLM (optional)**: uses `OPENAI_API_KEY` to propose new questions + infer missing attributes when learning.
+- **Bonus LLM (optional)**: uses `OPENAI_API_KEY` to propose new questions 
 
 ### Prereqs
 - Node.js + npm
